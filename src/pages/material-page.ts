@@ -12,7 +12,8 @@ export class MaterialPage {
         await this.page.goto("https://material.playwrightvn.com/index.html");
     };
 
-    async goToPage(pageName : string) {
-        await this.page.getByRole('link', {name : `${pageName}`}).click();
+    async goToRegisterPage() {
+        await this.page.getByRole('link', {name : "Register Page"}).click();
+        return new RegisterPage(this.page);
     };
 };

@@ -1,0 +1,41 @@
+[
+    {
+        "testCase": "Valid - Male, single hobby",
+        "userName": "dev_john_doe",
+        "email": "john.doe@dev.playwrightvn.com",
+        "gender": "Male",
+        "hobbies": [
+            "Reading"
+        ]
+    },
+    {
+        "testCase": "Valid - Female, multiple hobbies",
+        "userName": "dev_jane_smith",
+        "email": "jane.smith@dev.playwrightvn.com",
+        "gender": "Female",
+        "hobbies": [
+            "Reading",
+            "Traveling"
+        ]
+    },
+    {
+        "testCase": "Valid - Male, all hobbies",
+        "userName": "dev_alex_nguyen",
+        "email": "alex.nguyen@dev.playwrightvn.com",
+        "gender": "Male",
+        "hobbies": [
+            "Reading",
+            "Traveling",
+            "Cooking"
+        ]
+    },
+    {
+        "testCase": "Valid - Female, single hobby",
+        "userName": "dev_lisa_tran",
+        "email": "lisa.tran@dev.playwrightvn.com",
+        "gender": "Female",
+        "hobbies": [
+            "Cooking"
+        ]
+    }
+]
